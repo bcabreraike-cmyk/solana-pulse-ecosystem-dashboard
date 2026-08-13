@@ -1,0 +1,37 @@
+{
+  "project": "Solana Pulse",
+  "generatedAt": "2026-08-13",
+  "source": {
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "methods": ["getHealth", "getSlot", "getBlockHeight", "getEpochInfo", "getSupply", "getVoteAccounts", "getRecentPerformanceSamples"]
+  },
+  "network": {
+    "health": "ok",
+    "slot": 439087844,
+    "blockHeight": 417139352,
+    "epoch": 1016,
+    "epochSlotIndex": 175843,
+    "slotsInEpoch": 432000,
+    "estimatedTps": 4512.6,
+    "averageSlotSeconds": 0.4167
+  },
+  "validators": {
+    "active": 688,
+    "delinquent": 9
+  },
+  "supplySol": {
+    "circulating": 582613952.99,
+    "total": 632135573.88
+  },
+  "sample": {
+    "slot": 439087822,
+    "periodSeconds": 60,
+    "slots": 144,
+    "transactions": 270753,
+    "nonVoteTransactions": 172070
+  },
+  "notes": [
+    "This file is a reproducible sample; the live dashboard refreshes values at runtime.",
+    "TPS is estimated from the returned performance sample and is not a finalized throughput benchmark."
+  ]
+}
